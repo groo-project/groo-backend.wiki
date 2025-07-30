@@ -125,3 +125,7 @@ class 배치 {
 
 공지사항 "1" --> 회원 : 관리자
 ```
+
+---
+
+<img width="1050" height="1244" alt="image" src="https://github.com/user-attachments/assets/b976016a-e4fa-47cf-9b91-1624d4552d94" />
